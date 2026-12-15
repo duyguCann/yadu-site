@@ -12,6 +12,7 @@
 <h1>ya<span class="dp">du</span></h1>
 <p class="lead tr">Günlük anlar için küçük uygulamalar.</p>
 <p class="lead en">Small apps for everyday moments.</p>
+<div class="heroapps"><a class="btn w" href="#apps"><span class="tr">Uygulamalara bak ↓</span><span class="en">See the apps ↓</span></a><a href="spinchoice/" aria-label="spinChoice"><img src="spinchoice-icon.png" alt=""></a><a href="tranquil-bubbles/" aria-label="Tranquil Bubbles"><img src="tranquil-icon.png" alt=""></a><a href="notunto/" aria-label="Notunto"><img src="notunto-icon.png" alt=""></a></div>
 </div></div>
 <section class="blk"><div class="wrap">
 <p class="tag"><span class="tr">KİMİZ</span><span class="en">ABOUT</span></p>
@@ -26,16 +27,19 @@
 <h2 class="tr">Üç küçük uygulama.</h2><h2 class="en">Three small apps.</h2>
 <div style="display:flex;flex-direction:column;gap:56px">
 <div class="app"><img src="spinchoice-icon.png" alt="spinChoice"><div style="flex:1 1 320px;display:flex;flex-direction:column;gap:16px">
+<p class="tag" style="margin:0"><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></p>
 <h3 class="ah">spinChoice</h3>
 <p style="margin:0" class="tr">Kararsız kaldıysan çevir. Soruyu yaz, seçenekleri ekle, kararı çark versin. Hesap yok, reklam yok.</p>
 <p style="margin:0" class="en">Can't decide? Just spin it. Write a question, add your options and let the wheel decide. No account, no ads.</p>
 <div><a class="btn" href="spinchoice/"><span class="tr">Daha fazla</span><span class="en">Learn more</span></a></div></div></div>
 <div class="app"><img src="tranquil-icon.png" alt="Tranquil Bubbles"><div style="flex:1 1 320px;display:flex;flex-direction:column;gap:16px">
+<p class="tag" style="margin:0"><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></p>
 <h3 class="ah">Tranquil Bubbles</h3>
 <p style="margin:0" class="tr">Aklındaki kaygıyı yaz, baloncuğa dönüştüğünü gör, üzerine düşün ve bırak.</p>
 <p style="margin:0" class="en">Write down a worry, watch it become a bubble, reflect on it and let it go.</p>
 <div><a class="btn" href="tranquil-bubbles/"><span class="tr">Daha fazla</span><span class="en">Learn more</span></a></div></div></div>
 <div class="app"><img src="notunto-icon.png" alt="Notunto"><div style="flex:1 1 320px;display:flex;flex-direction:column;gap:16px">
+<p class="tag" style="margin:0"><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></p>
 <h3 class="ah">Notunto</h3>
 <p style="margin:0" class="tr">Fikirlerini sesle ya da yazıyla yakala, sonra birine dönüp kısa, sakin bir an ayır. Veriler cihazında kalır.</p>
 <p style="margin:0" class="en">Capture ideas by voice or text, then come back and spend a short, gentle moment on one. Your data stays on your device.</p>
@@ -45,11 +49,13 @@
 <section class="blk" style="border-bottom:0"><div class="wrap">
 <p class="tag"><span class="tr">İLETİŞİM</span><span class="en">CONTACT</span></p>
 <h2 style="font-size:clamp(22px,6.4vw,56px)"><a href="mailto:weareyadu@gmail.com" style="text-underline-offset:6px">weareyadu@gmail.com</a></h2>
+<div class="btns"><a class="btn" href="mailto:weareyadu@gmail.com"><span class="tr">E-posta gönder</span><span class="en">Send an email</span></a><button class="btn o" type="button" id="cp"><span class="tr">Adresi kopyala</span><span class="en">Copy address</span></button></div>
 </div></section>
 <footer class="wrap"><span>© 2026 Yadu</span><span><a href="spinchoice/privacy/"><span class="tr">Gizlilik politikası</span><span class="en">Privacy policy</span></a> · <a href="mailto:weareyadu@gmail.com">weareyadu@gmail.com</a></span></footer>
 <script>
 (function(){var l=localStorage.getItem('yadu-l')||((navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en');set(l);
 function set(v){document.body.setAttribute('data-l',v);document.documentElement.lang=v;var b=document.querySelector('.lang');if(b)b.textContent=v==='tr'?'EN':'TR';}
 var b=document.querySelector('.lang');if(b)b.onclick=function(){var n=document.body.getAttribute('data-l')==='tr'?'en':'tr';localStorage.setItem('yadu-l',n);set(n)};})();
+var c=document.getElementById('cp');if(c)c.onclick=function(){var h=c.innerHTML;if(!navigator.clipboard)return;navigator.clipboard.writeText('weareyadu@gmail.com').then(function(){c.innerHTML='<span class="tr">Kopyalandı ✓</span><span class="en">Copied ✓</span>';setTimeout(function(){c.innerHTML=h},2000)})};
 </script>
 </body></html>
