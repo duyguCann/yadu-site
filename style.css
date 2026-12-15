@@ -45,3 +45,19 @@ footer a{text-underline-offset:3px}
 body[data-l=tr] .tr,body[data-l=en] .en{display:revert}
 header .dp{background:transparent!important;color:inherit!important;padding:.1em 0 .08em!important}
 .ah{font-family:'Epilogue',sans-serif;font-weight:800;font-size:34px;letter-spacing:-.03em;margin:0;line-height:1.05}
+nav{gap:6px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+.lang{font-size:0;display:inline-flex;align-items:center;min-height:44px;padding:0 0 0 6px;border:0}
+.lang::before,.lang::after{font-size:14px;font-weight:700;letter-spacing:.06em;padding:6px 10px;border:1.5px solid currentColor;opacity:.5;line-height:1.4}
+.lang::before{content:"TR";border-right-width:0}
+.lang::after{content:"EN"}
+body[data-l=tr] .lang::before,body[data-l=en] .lang::after{opacity:1;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.heroapps{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:40px 0 0}
+.heroapps a{display:block;border-radius:14px}
+.heroapps img{width:56px;height:56px;border-radius:14px;display:block}
+.heroapps .btn{margin-right:10px}
+.btn.w{background:#fff;color:#000}
+button.btn{font-family:inherit;cursor:pointer;line-height:inherit}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+@media(max-width:520px){.heroapps .btn{flex:0 0 100%;margin:0 0 8px;text-align:center}}
