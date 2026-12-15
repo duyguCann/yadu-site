@@ -44,3 +44,4 @@ footer a{text-underline-offset:3px}
 .tr,.en{display:none}
 body[data-l=tr] .tr,body[data-l=en] .en{display:revert}
 header .dp{background:transparent!important;color:inherit!important;padding:.1em 0 .08em!important}
+.ah{font-family:'Epilogue',sans-serif;font-weight:800;font-size:34px;letter-spacing:-.03em;margin:0;line-height:1.05}
