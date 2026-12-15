@@ -27,7 +27,7 @@ h2{font-family:'Epilogue',sans-serif;font-weight:800;letter-spacing:-.03em;line-
 .card h3{font-family:'Epilogue',sans-serif;font-weight:800;font-size:26px;letter-spacing:-.02em;margin:0}
 .card p{margin:0}
 .app{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
-.app img{width:128px;height:128px;border-radius:28px;border:1.5px solid #000}
+.app img{width:128px;height:128px;border-radius:28px}
 .btn{display:inline-block;background:#000;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;font-size:16px}
 .btn.o{background:#fff;color:#000;border:1.5px solid #000;padding:12.5px 20.5px}
 .btn:hover{opacity:.85}
