@@ -61,3 +61,15 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 button.btn{font-family:inherit;cursor:pointer;line-height:inherit}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
 @media(max-width:520px){.heroapps .btn{flex:0 0 100%;margin:0 0 8px;text-align:center}}
+.blk.apps{border-bottom:0;padding-top:72px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-top:8px}
+.acard{background:var(--bg);color:var(--fg);text-decoration:none;border-radius:28px;padding:32px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;transition:transform .25s ease,box-shadow .25s ease}
+.acard:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.acard img{width:112px;height:112px;border-radius:25px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .25s ease}
+.acard:hover img{transform:rotate(-4deg) scale(1.04)}
+.acard .at{display:flex;flex-direction:column;gap:12px}
+.acard .tag{margin:0;opacity:.7}
+.acard h3{font-family:'Epilogue',sans-serif;font-weight:800;font-size:36px;letter-spacing:-.03em;line-height:1.05;margin:0}
+.acard p{margin:0}
+.acard .more{font-weight:700;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.acard,.acard img{transition:none}.acard:hover,.acard:hover img{transform:none}}
